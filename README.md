@@ -89,7 +89,7 @@ To change the difficulty, edit `public/js/data/`, then compare `npm run balance`
 
 `public/` is a static site and works on any host with https. `vercel.json` has the settings for Vercel. Each deploy rebuilds `sw.js`. The first time a player opens the game after a deploy, the stored version still runs while the new one downloads. The time after that they get the new one, with their save intact.
 
-The live game is the Vercel project `kingdom-defense`. It is not connected to this repository yet: its build clones the repository at one fixed commit, so a push does not change the live game. To make every push go live, give Vercel's GitHub app access to this repository and connect it under the project's Git settings.
+The live game is the Vercel project `kingdom-defense`, connected to this repository. Every push to the default branch goes live by itself.
 
 On an iPhone, Safari and the installed app keep separate saves, so it is best to add the game to the home screen before the first battle.
 
