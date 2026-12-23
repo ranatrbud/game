@@ -455,7 +455,31 @@ export function paintTerrain(level, view, scale) {
   edge.addColorStop(1, `rgba(24,12,40,${biome === 'grave' || biome === 'lava' ? 0.46 : 0.26})`);
   c.fillStyle = edge;
   c.fillRect(view.x0, view.y0, w, h);
-  return { canvas, live, end, pools: spots.filter((s) => s.kind.flat).map((s) => [s.x, s.y]) };
+  return {
+    canvas, live, end,
+    pools: spots.filter((s) => s.kind.flat).map((s) => [s.x, s.y]),
+    hens: nests(level, spots, dice(level.id * 31 + 7)),
+    // what a chicken should not walk through or stand behind
+    solid: spots.filter((s) => !s.kind.tiny).map((s) => ({ x: s.x, y: s.y, r: s.kind.r + 10, top: s.kind.top + s.kind.cr })),
+  };
+}
+
+// Two quiet corners for the chickens to live in.
+function nests(level, spots, d) {
+  const paths = roadsOf(level);
+  const out = [];
+  for (let t = 0; t < 400 && out.length < 2; t++) {
+    const x = d.range(70, 1210);
+    const y = d.range(110, 610);
+    if ((y < 120 && (x < 440 || x > 1040)) || (y > 500 && x < 360)) continue;
+    if (paths.some((p) => p.nearest(x, y).dist < 62)) continue;
+    if (level.plots.some(([a, b]) => Math.hypot(a - x, b - y) < 76)) continue;
+    if (level.lake && Math.hypot((x - level.lake.x) / (level.lake.rx + 24), (y - level.lake.y) / (level.lake.ry + 24)) < 1) continue;
+    if (spots.some((s) => !s.kind.tiny && Math.hypot(s.x - x, s.y - y) < s.kind.r + 20)) continue;
+    if (out.some(([a, b]) => Math.hypot(a - x, b - y) < 300)) continue;
+    out.push([x, y]);
+  }
+  return out;
 }
 
 // Stretches of a road that run over water, as [from, to] distances.
