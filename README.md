@@ -1,5 +1,7 @@
 # Kingdom Defense
 
+**Play: https://kingdom-defense-mu.vercel.app**
+
 A funny medieval tower defense for phones, played sideways. Ten stages, six tower families with twelve ultimate forms, fifteen kinds of monsters, three bosses and one gate to protect. Progress is kept in `localStorage`, and once opened the game also runs without a connection.
 
 Plain ES modules and Canvas 2D. No dependencies and no build step. Every picture and every sound is made by code when the game starts.
@@ -85,7 +87,9 @@ To change the difficulty, edit `public/js/data/`, then compare `npm run balance`
 
 ## Put it online
 
-`public/` is a static site and works on any host with https. `vercel.json` has the settings for Vercel. Each deploy rebuilds `sw.js`, and players get the new version the next time they open the game.
+`public/` is a static site and works on any host with https. `vercel.json` has the settings for Vercel. Each deploy rebuilds `sw.js`. The first time a player opens the game after a deploy, the stored version still runs while the new one downloads. The time after that they get the new one, with their save intact.
+
+The live game is the Vercel project `kingdom-defense`. It is not connected to this repository yet: its build clones the repository at one fixed commit, so a push does not change the live game. To make every push go live, give Vercel's GitHub app access to this repository and connect it under the project's Git settings.
 
 On an iPhone, Safari and the installed app keep separate saves, so it is best to add the game to the home screen before the first battle.
 
