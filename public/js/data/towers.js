@@ -45,7 +45,7 @@ export const TOWERS = {
   },
   mage: {
     name: 'Mage Tower', role: 'Ignores armor', unlock: 2, air: true, type: 'magic',
-    text: 'Magic does not care about armor. Slow but heavy. Weak against magic resistance.',
+    text: 'Magic does not care about armor. Slow, but it hurts. A few monsters resist it.',
     tiers: [
       { cost: 100, range: 162, rate: 1.5, dmg: [17, 27] },
       { cost: 150, range: 172, rate: 1.5, dmg: [38, 57] },

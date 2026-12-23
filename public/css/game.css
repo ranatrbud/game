@@ -129,7 +129,7 @@ button:focus-visible { outline: .18em solid #fff; outline-offset: .12em; }
 .title .logo { position: absolute; left: 50%; top: calc(var(--st) + 2.5%); width: 33em; height: 13.4em; margin-left: -16.5em; animation: drop .7s cubic-bezier(.2,1.5,.4,1); }
 .title .menu { position: absolute; left: 0; right: 0; bottom: calc(var(--sb) + 3.1em); display: flex; justify-content: center; gap: .9em; align-items: flex-end; }
 .title .menu .btn.large { min-width: 7em; animation: breathe 1.7s infinite ease-in-out; }
-.title .sub { display: block; font: 800 .5em/1.1 Nunito, sans-serif; text-shadow: none; color: #2f4a12; margin-top: .1em; }
+.title .sub { display: block; font: 800 .5em/1.1 Nunito, sans-serif; text-shadow: none; color: #2f4a12; margin-top: .42em; }
 .title .btn.large > span { display: block; text-align: center; }
 .corner { position: absolute; display: flex; gap: .6em; }
 .corner.tl { left: calc(var(--sl) + .75em); top: calc(var(--st) + .65em); }

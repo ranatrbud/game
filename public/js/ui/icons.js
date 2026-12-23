@@ -152,7 +152,7 @@ const UI = {
   boot(c) {
     ink(c, 'M-9,-19 L6,-19 L6,1 Q17,4 19,12 L19,17 L-12,17 Q-13,6 -9,-4 Z', '#c98a4b', { s: 4.4, l: 2.4, w: 4 });
     line(c, 'M-12,12L19,12', '#5a3520', 3.4);
-    outline(c, 'M-22,-10L-16,-10M-24,0L-17,0', white, 2.6);
+    outline(c, 'M-20,-10L-15,-10M-21,0L-16,0', white, 2.6);
   },
   clock(c) {
     ink(c, ell(0, 1, 18), white, { s: 3.6, l: 0, w: 4, shade: '#c8bfae' });
@@ -189,8 +189,8 @@ const UI = {
     });
   },
   meteor(c) {
-    at(c, 4, 6, 0, () => PROPS.meteor.draw(c), 1);
-    at(c, -12, -9, 0, () => PROPS.meteor.draw(c), 0.5);
+    at(c, -13, -3, 0, () => PROPS.meteor.draw(c), 0.42);
+    at(c, 4, 9, 0, () => PROPS.meteor.draw(c), 0.8);
   },
   freeze(c) {
     const arms = new Path2D();

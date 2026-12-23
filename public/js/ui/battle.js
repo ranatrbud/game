@@ -520,6 +520,7 @@ export class Battle {
   end(wait) {
     this.clearHands();
     this.coach.finish();
+    this.meets.replaceChildren();
     this.over = wait;
     this.app.sound.theme(null);
   }

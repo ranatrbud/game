@@ -6,6 +6,11 @@ const upgradable = (w) => w.towers.find((t) => {
   const cost = w.upgradeCost(t, 'a');
   return cost !== null && cost <= w.gold;
 });
+// Soldiers belong where the first tower can shoot.
+const beside = (w) => {
+  const [t] = w.towers;
+  return w.plots.filter((p) => !p.tower).reduce((a, p) => (!a || Math.hypot(p.x - t.x, p.y - t.y) < Math.hypot(a.x - t.x, a.y - t.y) ? p : a), null);
+};
 const leader = (w) => w.enemies.reduce((a, e) => (!e.flying && e.x > 60 && (!a || e.dist > a.dist) ? e : a), null);
 
 const TIPS = [
@@ -19,7 +24,7 @@ const TIPS = [
     id: 'second', stage: 1, face: 'soldier:soldier-1', plot: true,
     when: (w) => w.wave === 0 && w.towers.length === 1 && w.gold >= 70,
     text: () => 'Still rich! Barracks put three soldiers on the road, so archers get more time to shoot.',
-    at: (b) => (b.ring.open ? b.ring.spot('barracks') : null),
+    at: (b) => (b.ring.plot ? b.ring.spot('barracks') : b.on(beside(b.world))),
   },
   {
     id: 'wave', stage: 1, face: 'monster:goblin',

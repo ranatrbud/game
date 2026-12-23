@@ -1,5 +1,5 @@
 // Made by tools/build-sw.mjs. Do not edit by hand.
-const CACHE = 'kingdom-defense-80c41cc22400';
+const CACHE = 'kingdom-defense-fbafb38148fd';
 const FILES = [
   '/',
   '/css/game.css',
