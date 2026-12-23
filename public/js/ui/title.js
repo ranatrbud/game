@@ -83,6 +83,7 @@ export class Title {
 
   update(dt) {
     const { scene } = this.app;
+    this.app.sound.hot = false;
     const w = this.world;
     w.step(dt);
     if (w.canCall && w.enemies.length < 6) w.callWave();

@@ -257,7 +257,7 @@ button:focus-visible { outline: .18em solid #fff; outline-offset: .12em; }
 .foe .stat .art { width: 1.3em; height: 1.3em; }
 
 .bossbar {
-  position: absolute; left: 50%; top: calc(var(--st) + .5em); transform: translateX(-50%); width: 19em; text-align: center; animation: drop .5s;
+  position: absolute; left: 60%; top: calc(var(--st) + .5em); margin-left: -9.5em; width: 19em; text-align: center; animation: drop .5s;
 }
 .bossbar .num { font-size: 1.02em; }
 .bossbar .life { height: .95em; border: .15em solid var(--ink); border-radius: .6em; background: #4a1f2a; overflow: hidden; }
@@ -283,6 +283,7 @@ button:focus-visible { outline: .18em solid #fff; outline-offset: .12em; }
   box-shadow: 0 .22em 0 rgba(43,26,28,.8); animation: rise .25s cubic-bezier(.2,1.5,.5,1); font-size: 1.02em; line-height: 1.24; pointer-events: none;
 }
 .coach .pic { width: 3.1em; height: 3.1em; flex: none; }
+.foe:not(.hide) + .coach { bottom: calc(var(--sb) + 5.1em); }
 .finger { position: absolute; width: 2.9em; height: 2.9em; margin: 1em 0 0 -1.33em; pointer-events: none; animation: poke .75s infinite ease-in-out; }
 .finger.down { margin: -3.9em 0 0 -1.57em; rotate: 180deg; }
 .notice { position: absolute; left: 50%; top: calc(var(--st) + 3.4em); transform: translateX(-50%); padding: .22em .95em .3em; border-radius: 1em; background: rgba(43,26,50,.88); color: var(--cream); pointer-events: none; animation: rise .18s; white-space: nowrap; }

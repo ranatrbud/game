@@ -120,6 +120,7 @@ export class Battle {
     const { scene, sound } = app;
     const { fx } = scene;
     let moved = 0;
+    sound.hot = w.phase === 'play' && w.enemies.length > 0;
     if (!this.paused) {
       const pace = (this.fast && w.active ? 2 : 1) * (fx.slow > 0 ? 0.35 : 1);
       moved = dt * (pace > 1 ? 1.5 : 1);
@@ -491,9 +492,9 @@ export class Battle {
       monsterPage(type), h('div.row.center', { style: { marginTop: '.6em' } }, button(this.app, '.gold', 'Got it', () => out(), 'check')));
   }
 
-  on_bossIn({ enemy, x, y }) {
+  on_bossIn({ enemy }) {
     const d = ENEMIES[enemy];
-    this.boss = this.world.enemies.find((e) => e.type === enemy && e.x === x && e.y === y)?.id ?? null;
+    this.boss = this.world.enemies.findLast((e) => e.type === enemy)?.id ?? null;
     this.app.save.meet(enemy);
     this.bossLife = h('i');
     clear(this.bossBar, h('div.num', { text: d.name }), h('div.life', {}, this.bossLife));
