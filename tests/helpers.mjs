@@ -5,7 +5,7 @@ export const DT = 1 / 60;
 
 // A straight 1200-unit road with one gate, so tests are easy to reason about.
 export const flat = (over = {}) => ({
-  id: 1, name: 'ทดสอบ', hearts: 20, gold: 5000, rest: 10, maxTier: 4,
+  id: 1, name: 'Test', hearts: 20, gold: 5000, rest: 10, maxTier: 4,
   paths: [[[-160, 300], [200, 300], [600, 300], [1040, 300]]],
   plots: [[400, 220], [600, 220], [800, 220]],
   waves: [[['goblin', 1]], [['goblin', 1]]],

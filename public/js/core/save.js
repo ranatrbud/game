@@ -2,7 +2,7 @@
 // blocked (private mode, some in-app browsers) the game runs on memory instead.
 import { UPGRADES, UPGRADE_COSTS } from '../data/upgrades.js';
 
-export const KEY = 'dan-nee-ham-phan';
+export const KEY = 'kingdom-defense';
 export const VERSION = 1;
 const STAGES = 10;
 

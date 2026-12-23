@@ -7,8 +7,8 @@
 // rest    seconds before the next wave comes by itself
 export const LEVELS = [
   {
-    id: 1, name: 'ทุ่งหญ้าชายแดน', biome: 'meadow', hearts: 20, gold: 210, rest: 16, maxTier: 2,
-    story: 'ก็อบลินกลุ่มแรกโผล่มา พวกมันบอกว่าแค่มาชมวิว แต่ถือกระบองมาด้วย',
+    id: 1, name: 'Border Meadow', biome: 'meadow', hearts: 20, gold: 210, rest: 16, maxTier: 2,
+    story: 'The first goblins have arrived. They say they are just here for the view. They brought clubs.',
     paths: [[[-160, 330], [90, 330], [240, 262], [400, 205], [555, 240], [630, 370], [720, 490], [880, 530], [1040, 490], [1160, 425], [1207, 330], [1210, 240]]],
     plots: [[150, 236], [400, 300], [503, 345], [737, 390], [880, 448], [1010, 405], [1115, 318]],
     waves: [
@@ -21,8 +21,8 @@ export const LEVELS = [
     ],
   },
   {
-    id: 2, name: 'สะพานข้ามธาร', biome: 'meadow', hearts: 20, gold: 220, rest: 17, maxTier: 2,
-    story: 'ออร์กข้ามสะพานมาโดยไม่จ่ายค่าผ่านทาง เรื่องนี้ยอมไม่ได้',
+    id: 2, name: 'Toll Bridge', biome: 'meadow', hearts: 20, gold: 220, rest: 17, maxTier: 2,
+    story: 'Orcs are crossing the bridge without paying the toll. This will not stand.',
     paths: [[[-160, 500], [140, 500], [330, 515], [445, 440], [455, 330], [445, 220], [540, 135], [700, 135], [790, 220], [795, 335], [805, 440], [900, 525], [1060, 535], [1185, 490], [1215, 390]]],
     plots: [[160, 426], [322, 438], [355, 215], [545, 228], [690, 228], [713, 440], [905, 438], [1060, 448]],
     river: [[-260, 285], [80, 315], [300, 338], [455, 332], [620, 348], [795, 337], [940, 300], [1075, 225], [1200, 140], [1480, 70]],
@@ -38,8 +38,8 @@ export const LEVELS = [
     ],
   },
   {
-    id: 3, name: 'ทางแยกโรงสี', biome: 'meadow', hearts: 18, gold: 260, rest: 18, maxTier: 3,
-    story: 'สไลม์ชอบแป้งสาลี และโรงสีก็มีแป้งเต็มโกดัง ข่าวร้ายคือมันมาสองทาง',
+    id: 3, name: 'Mill Crossing', biome: 'meadow', hearts: 18, gold: 260, rest: 18, maxTier: 3,
+    story: 'Slimes love flour, and the mill is full of it. Bad news: they come from two sides.',
     paths: [
       [[-160, 170], [100, 170], [260, 190], [390, 285], [540, 335], [680, 290], [780, 190], [920, 160], [1020, 250], [1005, 385], [1085, 490], [1195, 465], [1215, 370]],
       [[-160, 520], [110, 520], [270, 500], [390, 400], [540, 335], [680, 290], [780, 190], [920, 160], [1020, 250], [1005, 385], [1085, 490], [1195, 465], [1215, 370]],
@@ -58,8 +58,8 @@ export const LEVELS = [
     ],
   },
   {
-    id: 4, name: 'ป่ากระซิบ', biome: 'forest', hearts: 18, gold: 280, rest: 18, maxTier: 3,
-    story: 'ต้นไม้กระซิบว่า "ข้างบน" ไม่มีใครเข้าใจ จนกระทั่งเห็นค้างคาว',
+    id: 4, name: 'Whispering Woods', biome: 'forest', hearts: 18, gold: 280, rest: 18, maxTier: 3,
+    story: 'The trees keep whispering "look up". Nobody understood until the bats came.',
     paths: [[[-160, 510], [120, 510], [330, 530], [560, 520], [720, 440], [700, 325], [540, 285], [330, 305], [205, 235], [270, 135], [460, 115], [700, 140], [880, 190], [960, 315], [900, 440], [985, 545], [1130, 535], [1207, 440], [1215, 340]]],
     plots: [[170, 436], [360, 440], [485, 434], [600, 395], [370, 210], [500, 202], [640, 214], [790, 266], [850, 352], [1070, 453]],
     waves: [
@@ -76,8 +76,8 @@ export const LEVELS = [
     ],
   },
   {
-    id: 5, name: 'ค่ายราชาก็อบลิน', biome: 'forest', hearts: 20, gold: 320, rest: 19, maxTier: 4, boss: 'goblinKing',
-    story: 'ราชาก็อบลินตั้งค่ายขวางถนน แถมตั้งด่านเก็บเงินเอง',
+    id: 5, name: "Goblin King's Camp", biome: 'forest', hearts: 20, gold: 320, rest: 19, maxTier: 4, boss: 'goblinKing',
+    story: 'The Goblin King has set up camp on the road. He is charging a toll, too.',
     paths: [
       [[-160, 210], [90, 210], [240, 150], [420, 125], [610, 150], [730, 240], [830, 340], [950, 370], [1050, 440], [1140, 515], [1212, 450], [1215, 350]],
       [[-160, 450], [100, 450], [240, 525], [430, 550], [610, 520], [730, 430], [830, 340], [950, 370], [1050, 440], [1140, 515], [1212, 450], [1215, 350]],
@@ -98,8 +98,8 @@ export const LEVELS = [
     ],
   },
   {
-    id: 6, name: 'ช่องเขาหิมะ', biome: 'snow', hearts: 16, gold: 340, rest: 19, maxTier: 4,
-    story: 'หนาวจนน้ำมูกแข็ง โทรลล์ชอบมาก คุณไม่ค่อย',
+    id: 6, name: 'Frozen Pass', biome: 'snow', hearts: 16, gold: 340, rest: 19, maxTier: 4,
+    story: 'Cold enough to freeze your nose shut. Trolls love it. You do not.',
     paths: [[[1440, 140], [1200, 140], [930, 175], [660, 130], [420, 145], [310, 235], [390, 330], [640, 315], [900, 345], [1050, 435], [960, 530], [700, 500], [440, 525], [260, 505], [165, 445], [155, 360]]],
     plots: [[1130, 226], [985, 264], [845, 250], [700, 228], [540, 234], [892, 440], [735, 410], [590, 414], [440, 432], [305, 425], [1136, 434]],
     waves: [
@@ -118,8 +118,8 @@ export const LEVELS = [
     ],
   },
   {
-    id: 7, name: 'ทะเลสาบน้ำแข็ง', biome: 'snow', hearts: 18, gold: 360, rest: 20, maxTier: 4, boss: 'slimeKing',
-    story: 'ใต้น้ำแข็งมีบางอย่างนุ่มนิ่ม ใหญ่ และหิวมาก',
+    id: 7, name: 'Frostbite Lake', biome: 'snow', hearts: 18, gold: 360, rest: 20, maxTier: 4, boss: 'slimeKing',
+    story: 'Something under the ice is soft, huge and hungry.',
     paths: [
       [[560, -160], [555, 10], [480, 110], [330, 160], [230, 270], [240, 410], [370, 510], [580, 535], [800, 530], [930, 440], [1040, 515], [1160, 535], [1213, 470], [1215, 390]],
       [[1440, 170], [1200, 170], [1010, 150], [870, 190], [860, 320], [930, 440], [1040, 515], [1160, 535], [1213, 470], [1215, 390]],
@@ -142,8 +142,8 @@ export const LEVELS = [
     ],
   },
   {
-    id: 8, name: 'สุสานอัศวิน', biome: 'grave', hearts: 15, gold: 380, rest: 20, maxTier: 4,
-    story: 'อัศวินที่นี่ตายไปร้อยปีแล้ว แต่ยังมาเข้าเวรตรงเวลา',
+    id: 8, name: "Knights' Graveyard", biome: 'grave', hearts: 15, gold: 380, rest: 20, maxTier: 4,
+    story: 'The knights here died a hundred years ago. They still show up for duty on time.',
     paths: [
       [[-160, 150], [110, 150], [290, 190], [420, 320], [560, 440], [740, 460], [860, 350], [910, 215], [1015, 160], [1095, 245], [1070, 370], [1105, 480], [1200, 455], [1215, 350]],
       [[-160, 500], [110, 500], [290, 455], [420, 320], [560, 200], [740, 180], [860, 300], [945, 430], [1035, 525], [1145, 520], [1207, 450], [1215, 350]],
@@ -166,8 +166,8 @@ export const LEVELS = [
     ],
   },
   {
-    id: 9, name: 'ธารลาวา', biome: 'lava', hearts: 12, gold: 420, rest: 20, maxTier: 4,
-    story: 'ประตูอยู่ตรงกลาง ศัตรูมาสองฝั่ง และพื้นก็ร้อน ไม่มีข่าวดีเลย',
+    id: 9, name: 'River of Fire', biome: 'lava', hearts: 12, gold: 420, rest: 20, maxTier: 4,
+    story: 'The gate is in the middle, monsters come from both sides, and the floor is hot. There is no good news.',
     paths: [
       [[-160, 180], [80, 180], [230, 260], [210, 400], [330, 500], [500, 480], [600, 400], [640, 310], [640, 215]],
       [[1440, 180], [1200, 180], [1050, 260], [1070, 400], [950, 500], [780, 480], [680, 400], [640, 310], [640, 215]],
@@ -191,8 +191,8 @@ export const LEVELS = [
     ],
   },
   {
-    id: 10, name: 'บัลลังก์มังกร', biome: 'lava', hearts: 25, gold: 520, rest: 21, maxTier: 4, boss: 'dragon',
-    story: 'มังกรตื่นแล้ว และตื่นมาอารมณ์ไม่ดี เตรียมน้ำไว้ดับไฟด้วย',
+    id: 10, name: "Dragon's Throne", biome: 'lava', hearts: 25, gold: 520, rest: 21, maxTier: 4, boss: 'dragon',
+    story: 'The dragon is awake, and not a morning person. Keep some water ready.',
     paths: [
       [[-160, 170], [120, 170], [300, 210], [400, 330], [560, 400], [720, 360], [820, 240], [960, 200], [1060, 300], [1050, 430], [1130, 520], [1207, 455], [1215, 355]],
       [[-160, 520], [130, 520], [330, 490], [500, 535], [700, 530], [880, 470], [1050, 430], [1130, 520], [1207, 455], [1215, 355]],
